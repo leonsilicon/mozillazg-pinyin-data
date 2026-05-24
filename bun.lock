@@ -5,7 +5,7 @@
     "": {
       "name": "mozillazg-pinyin-data",
       "dependencies": {
-        "pinyin-tone2": "^1.1.0",
+        "pinyin-tone2": "^1.2.0",
       },
       "devDependencies": {
         "@types/node": "^25.6.2",
@@ -227,7 +227,7 @@
 
     "picomatch": ["picomatch@4.0.4", "", {}, "sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A=="],
 
-    "pinyin-tone2": ["pinyin-tone2@1.1.0", "", {}, "sha512-IKOJaQfVA5j4Ar5M5g6GdVaMi9EaJ43SXMYeUQJUC6yV4V09pNNp12PWcqFSxqhbfJ/SbqolINCAZ276KrnyMA=="],
+    "pinyin-tone2": ["pinyin-tone2@1.2.0", "", {}, "sha512-qKNTBhiGx2B2+gTC884Sx3/ACji4hutqJnQAktN0l7vMKDpPCH97DuIBXZ/43zPaNYCNYeDZ8XN9G/HMP4GQkQ=="],
 
     "pixelmatch": ["pixelmatch@7.2.0", "", { "dependencies": { "pngjs": "^7.0.0" }, "bin": { "pixelmatch": "bin/pixelmatch" } }, "sha512-xhcb4yHu9sM/G7foGzoLtXYcC0zHEaOXXjRKhGup0fw78Nf2Tkiapv4EQyMzrbcmQPsllAI7DbFY2UT7PlI9Pg=="],
 

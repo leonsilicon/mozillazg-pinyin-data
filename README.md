@@ -32,7 +32,8 @@ import pinyin from "@leonsilicon/mozillazg-pinyin-data/pinyin";
 - Tones 1–4 are appended as a single digit (`a` → `a1`, `a2`, `a3`, `a4`).
 - The neutral tone is written as `5` (e.g. `ma5`).
 - `ü` is written as `v` (e.g. `lüè` → `lve4`).
-- A small number of rare interjection readings on `ê`, `m`, `n` retain their original diacritics because `pinyin-tone2` does not convert them.
+- `ê` (used in a handful of interjections like 欸) is written as `e^` (e.g. `ế` → `e^2`).
+- Syllabic-consonant interjections (`ḿ ǹ ňg …` from characters like 呒, 嗯) are written with the tone digit directly on the base letter (`m2`, `n4`, `ng3`, …).
 
 ## Rebuild the data
 

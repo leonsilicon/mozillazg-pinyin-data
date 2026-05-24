@@ -1,6 +1,6 @@
 {
   "name": "@leonsilicon/mozillazg-pinyin-data",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Mapping of Chinese characters to pinyin (with tone numbers) derived from mozillazg/pinyin-data, distributed as JSON.",
   "homepage": "https://github.com/leonsilicon/mozillazg-pinyin-data#readme",
   "bugs": {
@@ -44,7 +44,7 @@
     "prepare": "vp config"
   },
   "dependencies": {
-    "pinyin-tone2": "^1.1.0"
+    "pinyin-tone2": "^1.2.0"
   },
   "devDependencies": {
     "@types/node": "^25.6.2",
